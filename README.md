@@ -2,6 +2,11 @@
 
 > **Capture any HTML `<table>` or modern ARIA `[role="grid"]` / `[role="table"]` dashboard (Stripe, Shopify, Notion, Airtable, financial portals) directly into native multi-sheet Excel (`.xlsx`), Clean CSV, JSON & Markdown — strictly inside local browser memory.**
 
+## 1-Click Official Store Install
+- **1-Click Official Install**: [Install Free on Microsoft Edge Add-ons Store](https://microsoftedge.microsoft.com/addons/detail/tablesnap-local-web-tab/kfpaihphfjcgggjohcjmbmlpcamnifdf)
+- **Lifetime Pro ($15)**: [TableSnap Local Pro](https://1349040029791.gumroad.com/l/tablesnap-local-pro) | **[Save 69%: All 4 LocalCraft Offline Tools ($19 Bundle)](https://1349040029791.gumroad.com/l/localcraft-all-access-bundle)**
+- **Free Web Tool**: https://yegen0000.github.io/table-to-excel.html
+
 ## Why TableSnap Local?
 - **Zero Backend Servers & Zero Telemetry**: 100% local processing, no `<all_urls>` host permissions (`activeTab` + `scripting` only when clicked).
 - **Dual-Engine Detection**: Handles standard HTML tables (with `colspan`) AND modern React/SaaS ARIA grids.
